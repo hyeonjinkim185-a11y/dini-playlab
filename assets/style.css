@@ -314,3 +314,9 @@ details.more .inner{padding:0 0 18px}
 .opt-price b{color:var(--burgundy);font-size:15px}
 .buy-link .bl-price{font-size:14px;font-weight:600;color:#F3E3C3}
 .opt-price b{font-family:var(--sans)}
+
+/* 휴대폰 줄바꿈: 한글은 단어 단위로, 목차 번호는 한 줄로 */
+body{word-break:keep-all;overflow-wrap:break-word}
+.toc a{flex-direction:column;align-items:stretch;gap:4px;padding:14px 0}
+.toc .no{flex:none;white-space:nowrap;min-width:0;font-size:12px}
+.label{white-space:nowrap}
